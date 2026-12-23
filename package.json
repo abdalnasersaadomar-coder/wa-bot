@@ -1,0 +1,15 @@
+{
+  "name": "wa-azhar-bot",
+  "version": "3.1.0",
+  "main": "index.js",
+  "scripts": {
+    "pair": "node index.js --pair",
+    "test": "node index.js --run --test",
+    "run": "node index.js --run",
+    "status": "node index.js --status"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.5.0"
+  }
+}
